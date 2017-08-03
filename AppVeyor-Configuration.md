@@ -26,3 +26,7 @@ assembly_info:
 
 ## Badge
 You can then use your badge into your website. As for this case, we add it to README.md. Go to Settings->Badges and you can choose an image type to embed to your site.
+
+Here's the sample badge!
+
+![](https://ci.appveyor.com/api/projects/status/qnvi3yqiiv139nkn?svg=true)
